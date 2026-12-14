@@ -272,6 +272,7 @@ Cron (* * * * *) ──> php artisan schedule:run ──> tenant:suspend-expired
 | Document | File Path | Description |
 | :--- | :--- | :--- |
 | **AI Handoff** | [`docs/AI-HANDOFF.md`](docs/AI-HANDOFF.md) | **Mandatory starting point for AI Coding Agents.** |
+| **Open Issues** | [`docs/ISSUES.md`](docs/ISSUES.md) | In-repo mirror of the GitHub issue tracker (audit snapshot + fix order). |
 | **Implementation Status** | [`docs/IMPLEMENTATION-STATUS.md`](docs/IMPLEMENTATION-STATUS.md) | Current implementation checklist. |
 | **System Architecture** | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Locked technical architecture and data flow. |
 | **Implementation Overview** | [`docs/IMPLEMENTATION.md`](docs/IMPLEMENTATION.md) | High-level summary of what is implemented. |

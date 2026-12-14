@@ -1,5 +1,9 @@
 # Implementation Status
 
+> **Outstanding defects:** see [`docs/ISSUES.md`](ISSUES.md) for the 14-item audit
+> register (5 High security, 1 Medium-High, 6 Medium, 2 Low). Items below marked
+> `[x]` describe implemented capability, not the absence of bugs.
+
 ## Authentication
 - [x] Login API
 - [x] Registration API

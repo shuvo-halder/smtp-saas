@@ -10,6 +10,7 @@ This document is the operational starting point for any AI coding agent working 
 - **Billing:** SSLCommerz integration, Prepaid subscription model.
 - **Outbound SMTP Policy:** Laravel Policy Daemon (`php artisan policy:serve`), Redis atomic Lua enforcement, Postfix `smtpd_data_restrictions`.
 - **Outbound Abuse & Bounce Tracking:** Log telemetry parser (`php artisan mail:process-log`), Redis atomic bounce counters, non-destructive threshold alerting (`storage/logs/abuse.log`).
+- **Open Issues:** Read [`docs/ISSUES.md`](ISSUES.md) before starting work. It mirrors the GitHub tracker and lists 14 outstanding defects, security gaps, and tech-debt items with file-level evidence.
 
 ## 2. Current Billing Lifecycle
 `NEW` (pending) -> `CHECKOUT` (pending invoice) -> `PAYMENT` -> `VERIFICATION` (IPN Webhook) -> `ACTIVE` (User active, Invoice paid, plan_expires_at updated) -> `EXPIRED` (Scheduler suspends user and domains) -> `RENEWAL` (Invoice paid, domains reactivated, plan_expires_at extended).

@@ -1,5 +1,10 @@
 # Changelog
 
+### Open Issues Register & Repository Audit Snapshot
+- **Added:** `docs/ISSUES.md` — in-repo mirror of the GitHub issue tracker with 14 audited defects (5 High security, 1 Medium-High, 6 Medium, 2 Low), each with file-level evidence, impact, proposed fix, and acceptance criteria.
+- **Added:** Links to the register from `README.md`, `docs/AI-HANDOFF.md`, and `docs/IMPLEMENTATION-STATUS.md`.
+- **Note:** Documentation-only change; no application code modified.
+
 ### Approved WSL2 PHP 8.3 Provisioning & Linux Queue Runtime Verification (Step 48B-R1)
 - **Implemented:** Approved WSL2 PHP 8.3 CLI Provisioning (`Ubuntu-22.04`):
   - Added owner-approved Ondřej Surý PPA (`ppa:ondrej/php`) inside WSL2 `Ubuntu-22.04` container with verified GPG fingerprint `B8DC7E53946656EFBCE4C1DD71DAEAAB4AD4CAB6`.
